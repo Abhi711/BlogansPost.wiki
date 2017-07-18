@@ -1,4 +1,5 @@
 SDMA- SofR Digital Marketing Academy is an India based Digital Marketing Institute which is located in PCMC/ Pune Maharashtra. They provide the best digital Marketing Knowledge with classroom training and also to work on live projects. The courses which they provides are Search Engine Optimization (SEO), Social Media Optimization (SMO), Search Engine Marketing (SEM), Social Media Marketing (SMM), Web Analytics, and Email Marketing. [SDMA- SoftR Digital Marketing Academy](http://sdma.co/) was founded on 8 May 2014, with the successful completion of 3 years within the industry; it caters to national and mid-stage Institute, helping people to create their online presence with their digital marketing Experts.
+
 **## About Courses**
 
 [SEO- Search Engine Optimization](http://sdma.co/seo-digital-courses-training-classes-pune) is a process of increasing the presence of your site in all the search engines in the world. Many of them believe that for learning SEO, you need to have technical skills which are the wrong assumption of people. You just need to have the basic knowledge of HTML which is included within the course.
